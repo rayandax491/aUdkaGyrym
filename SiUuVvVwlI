@@ -1,0 +1,14 @@
+```python
+import random
+
+list_numbers = []
+for _ in range(20):
+    list_numbers.append(random.randint(1, 100))
+
+sum_numbers = sum(list_numbers)
+average = sum_numbers / len(list_numbers)
+
+print("List of random numbers:", list_numbers)
+print("Sum of numbers:", sum_numbers)
+print("Average of numbers:", average)
+```
